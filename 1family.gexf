@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf version="1.2" xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http:///www.gexf.net/1.1draft/viz">
+  <meta/>
+  <graph defaultedgetype="directed">
+    <attributes class="node">
+      <attribute id="interval" title="interval" type="string"/>
+      <attribute id="rawSize" title="rawSize" type="integer"/>
+    </attributes>
+    <attributes class="edge">
+      <attribute id="interval" title="interval" type="string"/>
+      <attribute id="rawWeight" title="rawWeight" type="double"/>
+    </attributes>
+    <nodes>
+      <node id="Lee_Byung-chul" label="Lee Byung-chul">
+        <attvalues>
+          <attvalue for="interval" value="Lee I"/>
+          <attvalue for="rawSize" value="36"/>
+        </attvalues>
+        <viz:color r="255" g="72" b="133"/>
+        <viz:size value="36"/>
+        <viz:position x="-139.18653171217292" y="951.4790939880763"/>
+      </node>
+      <node id="Hong_Jin-ki" label="Hong Jin-ki">
+        <attvalues>
+          <attvalue for="interval" value="Hong I"/>
+          <attvalue for="rawSize" value="36"/>
+        </attvalues>
+        <viz:color r="111" g="136" b="235"/>
+        <viz:size value="36"/>
+        <viz:position x="638.7289335014818" y="948.6005326550477"/>
+      </node>
+      <node id="Hong_Ra-hee" label="Hong Ra-hee">
+        <attvalues>
+          <attvalue for="interval" value="II"/>
+          <attvalue for="rawSize" value="25"/>
+        </attvalues>
+        <viz:color r="202" g="151" b="235"/>
+        <viz:size value="25"/>
+        <viz:position x="265.31782956675744" y="528.4447625723996"/>
+      </node>
+      <node id="Lee_Kun-hee" label="Lee Kun-hee">
+        <attvalues>
+          <attvalue for="interval" value="Lee II"/>
+          <attvalue for="rawSize" value="25"/>
+        </attvalues>
+        <viz:color r="255" g="232" b="240"/>
+        <viz:size value="25"/>
+        <viz:position x="-120.3625134906743" y="532.7168585746128"/>
+      </node>
+      <node id="Hong_Seok-hyun" label="Hong Seok-hyun">
+        <attvalues>
+          <attvalue for="interval" value="Hong II"/>
+          <attvalue for="rawSize" value="25"/>
+        </attvalues>
+        <viz:color r="74" g="165" b="255"/>
+        <viz:size value="25"/>
+        <viz:position x="638.8028717032088" y="531.053823305381"/>
+      </node>
+      <node id="Hong_Jeong-do" label="Hong Jeong-do">
+        <attvalues>
+          <attvalue for="interval" value="Hong III"/>
+          <attvalue for="rawSize" value="20"/>
+        </attvalues>
+        <viz:color r="203" g="226" b="254"/>
+        <viz:size value="20"/>
+        <viz:position x="642.3496624045526" y="273.2929599426727"/>
+      </node>
+      <node id="Samsung" label="Samsung">
+        <attvalues>
+          <attvalue for="interval" value="Company"/>
+          <attvalue for="rawSize" value="45"/>
+        </attvalues>
+        <viz:color r="255" g="232" b="141"/>
+        <viz:size value="45"/>
+        <viz:position x="-453.1921224141614" y="668.595943228001"/>
+      </node>
+      <node id="JoongAng_Ilbo" label="JoongAng Ilbo">
+        <attvalues>
+          <attvalue for="interval" value="Media"/>
+          <attvalue for="rawSize" value="45"/>
+        </attvalues>
+        <viz:color r="255" g="160" b="8"/>
+        <viz:size value="45"/>
+        <viz:position x="1128.338465975307" y="642.5235461369065"/>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="82" source="Lee_Byung-chul" target="Samsung" weight="5.25" label="founded">
+        <attvalues>
+          <attvalue for="interval" value="founded"/>
+          <attvalue for="rawWeight" value="5.25"/>
+        </attvalues>
+        <viz:color r="139" g="87" b="42"/>
+      </edge>
+      <edge id="83" source="Lee_Byung-chul" target="JoongAng_Ilbo" weight="5.25" label="founded">
+        <attvalues>
+          <attvalue for="interval" value="founded"/>
+          <attvalue for="rawWeight" value="5.25"/>
+        </attvalues>
+        <viz:color r="139" g="87" b="42"/>
+      </edge>
+      <edge id="84" source="Lee_Byung-chul" target="Hong_Jin-ki" weight="3" label="business partner">
+        <attvalues>
+          <attvalue for="interval" value="partner"/>
+          <attvalue for="rawWeight" value="3"/>
+        </attvalues>
+        <viz:color r="139" g="87" b="42"/>
+      </edge>
+      <edge id="85" source="Lee_Byung-chul" target="Lee_Kun-hee" weight="9.75" label="father">
+        <attvalues>
+          <attvalue for="interval" value="father"/>
+          <attvalue for="rawWeight" value="9.75"/>
+        </attvalues>
+        <viz:color r="155" g="155" b="155"/>
+      </edge>
+      <edge id="86" source="Hong_Jin-ki" target="JoongAng_Ilbo" weight="12" label="first president">
+        <attvalues>
+          <attvalue for="interval" value="business"/>
+          <attvalue for="rawWeight" value="12"/>
+        </attvalues>
+        <viz:color r="155" g="155" b="155"/>
+      </edge>
+      <edge id="87" source="Hong_Jin-ki" target="Hong_Seok-hyun" weight="9.75" label="father">
+        <attvalues>
+          <attvalue for="interval" value="father"/>
+          <attvalue for="rawWeight" value="9.75"/>
+        </attvalues>
+        <viz:color r="139" g="87" b="42"/>
+      </edge>
+      <edge id="88" source="Hong_Jin-ki" target="Hong_Ra-hee" weight="9.75" label="father">
+        <attvalues>
+          <attvalue for="interval" value="father"/>
+          <attvalue for="rawWeight" value="9.75"/>
+        </attvalues>
+        <viz:color r="139" g="87" b="42"/>
+      </edge>
+      <edge id="89" source="Hong_Ra-hee" target="Lee_Kun-hee" weight="12" label="married">
+        <attvalues>
+          <attvalue for="interval" value="married"/>
+          <attvalue for="rawWeight" value="12"/>
+        </attvalues>
+        <viz:color r="139" g="87" b="42"/>
+      </edge>
+      <edge id="90" source="Hong_Seok-hyun" target="Hong_Jeong-do" weight="9.75" label="father">
+        <attvalues>
+          <attvalue for="interval" value="father"/>
+          <attvalue for="rawWeight" value="9.75"/>
+        </attvalues>
+        <viz:color r="139" g="87" b="42"/>
+      </edge>
+      <edge id="91" source="Hong_Seok-hyun" target="JoongAng_Ilbo" weight="7.5" label="chairman">
+        <attvalues>
+          <attvalue for="interval" value="business"/>
+          <attvalue for="rawWeight" value="7.5"/>
+        </attvalues>
+        <viz:color r="155" g="155" b="155"/>
+      </edge>
+      <edge id="92" source="Hong_Jeong-do" target="JoongAng_Ilbo" weight="7.5" label="vice chairman">
+        <attvalues>
+          <attvalue for="interval" value="business"/>
+          <attvalue for="rawWeight" value="7.5"/>
+        </attvalues>
+        <viz:color r="155" g="155" b="155"/>
+      </edge>
+      <edge id="120" source="Lee_Kun-hee" target="Samsung" weight="3" label="former chairman">
+        <attvalues>
+          <attvalue for="interval" value="business"/>
+          <attvalue for="rawWeight" value="3"/>
+        </attvalues>
+        <viz:color r="155" g="155" b="155"/>
+      </edge>
+      <edge id="121" source="Hong_Ra-hee" target="Hong_Seok-hyun" weight="9.75" label="siblings">
+        <attvalues>
+          <attvalue for="interval" value="siblings"/>
+          <attvalue for="rawWeight" value="9.75"/>
+        </attvalues>
+        <viz:color r="139" g="87" b="42"/>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
